@@ -1,0 +1,13 @@
+.git
+.gitignore
+.dockerignore
+minikube-*
+*.yaml
+README.md
+LICENSE
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
