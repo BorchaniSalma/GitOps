@@ -1,3 +1,35 @@
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Local tools and binaries (install minikube from https://minikube.sigs.k8s.io)
+minikube-linux-amd64
+minikube-*
+
+# Local data and experiment tracking
+data/
+mlruns/
+wandb/
+
+# Terraform
+*.tfstate*
+.terraform/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
